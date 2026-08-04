@@ -28,7 +28,11 @@ jobs:
 
       - name: Build
         env:
-          VITE_API_URL: http://${{ vars.ALB_DNS_NAME }}
+          # Empty on purpose: CloudFront now proxies API path patterns
+          # (/posts, /tools, /auth, /health) to the ALB, so the frontend
+          # calls same-origin relative paths. This keeps the browser on
+          # HTTPS even though the ALB itself only speaks HTTP.
+          VITE_API_URL: ""
         run: npm run build
 
       - uses: actions/upload-artifact@v4
