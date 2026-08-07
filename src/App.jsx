@@ -13,7 +13,7 @@ function App() {
     <div className="page">
       <header className="site-header">
         <NavBar />
-        <p className="tagline">Notes from the workshop — hand tools, joinery, and shop safety.</p>
+        <p className="tagline">BABA Notes from the workshop — hand tools, joinery, and shop safety.</p>
       </header>
 
       <main>
